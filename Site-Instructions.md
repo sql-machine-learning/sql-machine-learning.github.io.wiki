@@ -112,3 +112,22 @@ defaults:
       nav_order: 1 # order them in nav
 # all of the value after will overwrite values before
 ```
+And every parent can be find in doc_index directory
+
+## Update
+
+This project now will not update it automatically, so we need to update when sqlflow docs update.
+
+```bash
+# update submodule 
+$ git submodule update --recursive --remote
+```
+
+build sites and git add&commit docs directory to update site
+
+
+## Common problem
+
+- jekyll liquid syntax error
+  
+  Usually with {{}} in the doc will cause this, wrap them in `{% raw %}` and `{% endraw %}` or delete them
