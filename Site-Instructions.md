@@ -131,8 +131,8 @@ main:
 This project now will update it automatically, so all we need to update is files we need.
 
 ```bash
-# update submodule 
-$ git submodule update --recursive --remote
+# update submodule --init is for the first time
+$ git submodule update --init --recursive --remote
 ```
 
 Then push changes, waiting for GitHub pages changing (About 1-5 minutes, if there's no error)
