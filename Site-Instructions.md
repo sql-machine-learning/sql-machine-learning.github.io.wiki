@@ -19,7 +19,6 @@ Doc:
 ├── carousel.css
 ├── dist
 ├── doc_index -----| Doc Index pages
-├── docs ----------| Generating Destination
 ├── favicon.ico ---| Site favicon 
 ├── gohive
 ├── index.md ------| Index Config
@@ -45,11 +44,7 @@ $ bundle install
 ```bash
 $ bundle exec jekyll serve
 # Start serving through localhost:4000
-```
-
-```bash
-$ bundle exec jekyll build
-# build site files into docs
+# What you saw here will be what the website will be
 ```
 
 ## Site development
@@ -114,17 +109,33 @@ defaults:
 ```
 And every parent can be find in doc_index directory
 
+## Config
+
+### Navigation
+
+In _data/navigation.yml you could find it
+If links more than 3, you may change the style of _layout/index.html
+
+```yaml
+main:
+  - title: "Installation" # title
+    url: sqlflow/doc/installation # href
+  - title: "Documents"
+    url: doc_index/doc
+  - title: "GitHub"
+    url: https://github.com/sql-machine-learning
+```
+
 ## Update
 
-This project now will not update it automatically, so we need to update when sqlflow docs update.
+This project now will update it automatically, so all we need to update is files we need.
 
 ```bash
 # update submodule 
 $ git submodule update --recursive --remote
 ```
 
-build sites and git add&commit docs directory to update site
-
+Then push changes, waiting for GitHub pages changing (About 1-5 minutes, if there's no error)
 
 ## Common problem
 
