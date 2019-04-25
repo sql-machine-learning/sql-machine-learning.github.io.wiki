@@ -1,9 +1,9 @@
-## Base Technique 
-This project is based on Jekyll and Just The Docs
+## Site Generation
 
-Doc:
-- [Jekyll](https://jekyllrb.com/docs/)
-- [Just the Doc](https://pmarsceill.github.io/just-the-docs/docs/)
+We use the following tools to generate content in this repo into our Web site https://sqlflow.org:
+
+- [Jekyll](https://jekyllrb.com/docs/) is a site generator that converts Markdown files into HTML files. 
+- [Just the Doc](https://pmarsceill.github.io/just-the-docs/)
 
 ## Project Structure
 
