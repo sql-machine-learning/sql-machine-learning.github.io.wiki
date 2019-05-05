@@ -99,6 +99,7 @@ defaults:
       layout: "doc"
       nav_exclude: true # hide all files from nav
       grand_parent: Document
+      prefix: '/sqlflow/' # In order to generate correct links, we add this key to replace '/' in documents' links
   - scope:
       path: "sqlflow/doc/quickstart.md"
     values:
