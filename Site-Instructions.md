@@ -1,6 +1,6 @@
 ## Site Generation
 
-We use the following tools to generate content in this repo into our Web site https://sqlflow.org:
+We use the following tools to generate content in this repo into our web site https://sqlflow.org:
 
 - [Jekyll](https://jekyllrb.com/docs/) is a site generator that converts Markdown files into HTML files. 
 - [Just the Doc](https://pmarsceill.github.io/just-the-docs/)
@@ -49,11 +49,11 @@ $ bundle exec jekyll serve
 
 ## Site development
 
-There are two kinds of page in this project now, Doc and Page
+There are two kinds of pages in this project now: doc and page
 
 ### Page
 
-Pages are not using Just the Docs theme. It's a custom pages.
+Pages are not using Just the Docs theme. It's a custom page.
 
 #### Site index
 
@@ -84,14 +84,14 @@ Some of `index.html` just for redirecting page or redirecting go import usage, t
 
 ### Docs
 
-Docs are using just the doc theme, and usually, they are from sqlflow's markdown files.
+Docs are using just the doc theme, and usually, they are from SQLFlow's markdown files.
 
-They are all using _layout/doc.md layout, and by default, they are nav excluded.
+They are all using `_layout/doc.md` layout, and by default, they are nav excluded.
 
 And we are using the config to implement it
 
 ```yaml
-# in _config.yml, using defaults to set default value of md files
+# in `_config.yml`, using defaults to set default value of md files
 defaults:
   - scope:
       path: "sqlflow"
@@ -114,7 +114,7 @@ And every parent can be find in doc_index directory
 
 ### Navigation
 
-In _data/navigation.yml you could find it
+In `_data/navigation.yml` you could find it
 If links more than 3, you may change the style of _layout/index.html
 
 ```yaml
@@ -129,7 +129,7 @@ main:
 
 ## Update
 
-This project now will update it automatically, so all we need to update is files we need.
+This project now will update it automatically, so all we need to update is the files we need.
 
 ```bash
 # update submodule --init is for the first time
