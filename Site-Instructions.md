@@ -42,7 +42,7 @@ $ bundle install
 ```
 
 ```bash
-$ bundle exec jekyll serve
+$ bundle exec jekyll serve --incremental
 # Start serving through localhost:4000
 # What you saw here will be what the website will be
 ```
